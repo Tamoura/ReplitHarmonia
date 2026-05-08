@@ -1,0 +1,44 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "pq0cZ5x9J_Jk6R9XJoJRD"
+uri = "file://artifacts/harmonia/src/assets/hero.png"
+type = "image"
+title = "minimalist concrete timber living room"
+
+[[generated]]
+id = "DiJ_scuYUIvyU-0B0Q6mp"
+uri = "file://artifacts/harmonia/src/assets/portfolio-1.png"
+type = "image"
+title = "warm residential living space"
+
+[[generated]]
+id = "gKjsIJKtqJKUwgT4CfMGx"
+uri = "file://artifacts/harmonia/src/assets/portfolio-2.png"
+type = "image"
+title = "modern minimalist kitchen"
+
+[[generated]]
+id = "O2idRtt6wX-ctZZ43pLvU"
+uri = "file://artifacts/harmonia/src/assets/portfolio-3.png"
+type = "image"
+title = "luxury hospitality lobby"
+
+[[generated]]
+id = "rOa8ulc12NB-EQMnKesCc"
+uri = "file://artifacts/harmonia/src/assets/portfolio-4.png"
+type = "image"
+title = "elegant minimalist bedroom"
+
+[[generated]]
+id = "K9N9L5RVUTJk5hMeFHnJ_"
+uri = "file://artifacts/harmonia/src/assets/materials.png"
+type = "image"
+title = "bespoke furniture and materials"
+
+[[generated]]
+id = "qa9cfgvh_7HhULda0vyLE"
+uri = "file://artifacts/harmonia/src/assets/studio.png"
+type = "image"
+title = "high-end design studio workspace"

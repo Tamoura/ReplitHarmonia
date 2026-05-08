@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Harmonia Build Interior Design"
+version = "1.0.0"
+id = "artifacts/harmonia"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 20215
+
+[services.development]
+run = "pnpm --filter @workspace/harmonia run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/harmonia", "run", "build" ]
+publicDir = "artifacts/harmonia/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "20215"
+BASE_PATH = "/"

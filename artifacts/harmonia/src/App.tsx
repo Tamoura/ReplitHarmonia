@@ -6,6 +6,7 @@ import { SiteProvider } from "@/context/SiteContext";
 import NotFound from "@/pages/not-found";
 import Home from "@/pages/Home";
 import ServiceDetail from "@/pages/ServiceDetail";
+import ScrollRestorer from "@/components/ScrollRestorer";
 
 const queryClient = new QueryClient();
 
@@ -25,6 +26,7 @@ function App() {
       <TooltipProvider>
         <SiteProvider>
           <WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, "")}>
+            <ScrollRestorer />
             <Router />
           </WouterRouter>
         </SiteProvider>

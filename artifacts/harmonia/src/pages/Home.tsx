@@ -11,7 +11,7 @@ import materialsImg from "../assets/materials.png";
 import brandStationery from "@assets/IMG_2942_1778265714255.jpeg";
 import brandEnvelope from "@assets/IMG_2945_1778265714255.jpeg";
 import brandBrochure from "@assets/IMG_2946_1778265714255.jpeg";
-import brandSignature from "@assets/IMG_2947_1778265714255.png";
+
 
 const CRIMSON = "#660C0D";
 const ALABASTER = "#EFEBE1";
@@ -74,7 +74,7 @@ const t = {
     submitBtn: "Submit Inquiry",
     footerSub: "Construction & Interior Design",
     address: "Ten Works Business Center, First Floor,\nDoha Souq Mall, Doha, Qatar",
-    phones: "+974 4496 5428 (Land) · +974 6649 0902 (Mobile)",
+    phones: "+974 3370 6690",
     email: "info@harmonia-construction.com",
     copyright: `© ${new Date().getFullYear()} Harmonia Build Interior Design`,
   },
@@ -127,7 +127,7 @@ const t = {
     submitBtn: "إرسال الاستفسار",
     footerSub: "إنشاء وتصميم داخلي",
     address: "مركز تن وركس للأعمال، الطابق الأول،\nسوق الدوحة مول، الدوحة، قطر",
-    phones: "٩٧٤ ٤٤٩٦ ٥٤٢٨+ (أرضي) · ٩٧٤ ٦٦٤٩ ٠٩٠٢+ (جوال)",
+    phones: "٩٧٤ ٣٣٧٠ ٦٦٩٠+",
     email: "info@harmonia-construction.com",
     copyright: `© ${new Date().getFullYear()} هارمونيا للإنشاء والتصميم الداخلي`,
   },
@@ -546,9 +546,6 @@ export default function Home() {
               ))}
             </div>
 
-            <div className="mt-14">
-              <img src={brandSignature} alt="Ahmed Hashim — CEO" className="w-full max-w-sm opacity-75" />
-            </div>
           </FadeIn>
 
           <FadeIn delay={0.2}>

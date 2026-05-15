@@ -5,11 +5,11 @@ import { useSite } from "@/context/SiteContext";
 import { serviceBySlug, services } from "@/data/services";
 import SiteNav from "@/components/SiteNav";
 
-import portfolio1 from "../assets/portfolio-1.png";
-import portfolio2 from "../assets/portfolio-2.png";
-import portfolio3 from "../assets/portfolio-3.png";
-import portfolio4 from "../assets/portfolio-4.png";
-import materialsImg from "../assets/materials.png";
+import room1 from "@assets/IMG_3027_1778871546330.jpeg";
+import room2 from "@assets/IMG_3026_1778871546330.jpeg";
+import bar from "@assets/IMG_3024_1778871546330.jpeg";
+import dining1 from "@assets/IMG_3022_1778871546330.jpeg";
+import dining2 from "@assets/IMG_3023_1778871546330.jpeg";
 import brandBrochure from "@assets/IMG_2946_1778265714255.jpeg";
 import brochureWhite from "@assets/IMG_2953_1778267466229.jpeg";
 import brochureDark from "@assets/IMG_2948_1778267466229.jpeg";
@@ -24,11 +24,11 @@ const EERIE_DEEP = "#0A0D0F";
 const DARK_SURFACE = "#1C2124";
 
 const heroImages: Record<string, string> = {
-  portfolio1,
-  portfolio2,
-  portfolio3,
-  portfolio4,
-  materialsImg,
+  room1,
+  room2,
+  bar,
+  dining1,
+  dining2,
   brandBrochure,
 };
 

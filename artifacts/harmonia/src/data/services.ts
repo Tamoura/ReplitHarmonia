@@ -22,7 +22,7 @@ export const services: ServiceData[] = [
   {
     slug: "interior-design",
     icon: "Heart",
-    heroImage: "portfolio1",
+    heroImage: "room1",
     en: {
       title: "Interior Design",
       tagline: "Creating balance in every space.",
@@ -101,7 +101,7 @@ export const services: ServiceData[] = [
   {
     slug: "architectural-design",
     icon: "Building2",
-    heroImage: "portfolio2",
+    heroImage: "room2",
     en: {
       title: "Architectural Design",
       tagline: "Structure, identity, and timeless elegance.",
@@ -259,7 +259,7 @@ export const services: ServiceData[] = [
   {
     slug: "design-build",
     icon: "Hammer",
-    heroImage: "portfolio3",
+    heroImage: "dining2",
     en: {
       title: "Design & Build",
       tagline: "One team. One vision. Complete delivery.",
@@ -338,7 +338,7 @@ export const services: ServiceData[] = [
   {
     slug: "project-management",
     icon: "Calendar",
-    heroImage: "portfolio4",
+    heroImage: "dining1",
     en: {
       title: "Project Management",
       tagline: "Delivered on time, on budget, to the highest standards.",
@@ -417,7 +417,7 @@ export const services: ServiceData[] = [
   {
     slug: "id-contracting",
     icon: "Wrench",
-    heroImage: "materialsImg",
+    heroImage: "bar",
     en: {
       title: "ID Contracting",
       tagline: "Craftsmanship that speaks for itself.",

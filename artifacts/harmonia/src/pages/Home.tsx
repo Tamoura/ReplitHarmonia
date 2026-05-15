@@ -6,12 +6,12 @@ import { useSite } from "@/context/SiteContext";
 import { services } from "@/data/services";
 import SiteNav from "@/components/SiteNav";
 
-import heroImg from "../assets/hero.png";
-import portfolio1 from "../assets/portfolio-1.png";
-import portfolio2 from "../assets/portfolio-2.png";
-import portfolio3 from "../assets/portfolio-3.png";
-import portfolio4 from "../assets/portfolio-4.png";
-import materialsImg from "../assets/materials.png";
+import heroImg from "@assets/IMG_3026_1778871546330.jpeg";
+import portfolio1 from "@assets/IMG_3027_1778871546330.jpeg";
+import portfolio2 from "@assets/IMG_3022_1778871546330.jpeg";
+import portfolio3 from "@assets/IMG_3023_1778871546330.jpeg";
+import portfolio4 from "@assets/IMG_3026_1778871546330.jpeg";
+import materialsImg from "@assets/IMG_3024_1778871546330.jpeg";
 import brandStationery from "@assets/IMG_2942_1778265714255.jpeg";
 import brandEnvelope from "@assets/IMG_2945_1778265714255.jpeg";
 import brandBrochure from "@assets/IMG_2946_1778265714255.jpeg";

@@ -154,7 +154,7 @@ export default function ServiceDetail() {
       <section style={{ background: bgDark, transition: "background 0.4s" }} className="py-24 md:py-36 px-6 md:px-14">
         <div className="max-w-screen-2xl mx-auto">
           <FadeIn>
-            <p className="text-xs uppercase tracking-[0.25em] mb-4" style={{ color: TAUPE }}>
+            <p className="text-sm md:text-base uppercase tracking-[0.25em] mb-4" style={{ color: TAUPE }}>
               {isAr ? "نطاق العمل" : "Scope of Work"}
             </p>
             <div className="w-12 h-px mb-12" style={{ background: `${ALABASTER}35` }} />
@@ -167,10 +167,10 @@ export default function ServiceDetail() {
                   <span className="text-xs tracking-[0.2em] mb-4 block" style={{ color: TAUPE }}>
                     {String(i + 1).padStart(2, "0")}
                   </span>
-                  <h3 className="text-xl md:text-2xl mb-4" style={{ color: ALABASTER }}>
+                  <h3 className="text-2xl md:text-3xl mb-4" style={{ color: ALABASTER }}>
                     {section.heading}
                   </h3>
-                  <p className="text-sm leading-relaxed" style={{ color: `${ALABASTER}68` }}>
+                  <p className="text-base md:text-lg leading-relaxed" style={{ color: `${ALABASTER}80` }}>
                     {section.body}
                   </p>
                 </div>
@@ -187,12 +187,12 @@ export default function ServiceDetail() {
       >
         <div className="max-w-screen-2xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 md:gap-28 items-center">
           <FadeIn>
-            <p className="text-xs uppercase tracking-[0.25em] mb-4" style={{ color: dark ? TAUPE : CRIMSON }}>
+            <p className="text-sm md:text-base uppercase tracking-[0.25em] mb-4" style={{ color: dark ? TAUPE : CRIMSON }}>
               {isAr ? "المخرجات" : "Deliverables"}
             </p>
             <div className="w-12 h-px mb-8" style={{ background: dark ? `${ALABASTER}35` : CRIMSON }} />
             <h2
-              className="text-3xl md:text-4xl leading-tight mb-10"
+              className="text-4xl md:text-5xl leading-[1.12] mb-10"
               style={{ color: dark ? ALABASTER : EERIE }}
             >
               {isAr ? "ما الذي تحصل عليه" : "What you receive"}
@@ -201,11 +201,11 @@ export default function ServiceDetail() {
               {c.deliverables.map((item, i) => (
                 <li key={i} className="flex items-start gap-4">
                   <Check
-                    size={15}
+                    size={17}
                     className="mt-1 shrink-0"
                     style={{ color: CRIMSON }}
                   />
-                  <span className="text-sm leading-relaxed" style={{ color: dark ? `${ALABASTER}80` : `${EERIE}88` }}>
+                  <span className="text-base md:text-lg leading-relaxed" style={{ color: dark ? `${ALABASTER}88` : `${EERIE}99` }}>
                     {item}
                   </span>
                 </li>
@@ -294,8 +294,8 @@ export default function ServiceDetail() {
       <footer className="py-10 px-6 md:px-14" style={{ background: EERIE_DEEP, color: ALABASTER }}>
         <div className="max-w-screen-2xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
           <div>
-            <div className="text-xl tracking-[0.14em] font-bold uppercase mb-1">Harmonia</div>
-            <div className="text-xs tracking-[0.18em] uppercase" style={{ color: TAUPE }}>
+            <div className="text-2xl tracking-[0.14em] font-bold uppercase mb-1">Harmonia Build</div>
+            <div className="text-sm tracking-[0.18em] uppercase" style={{ color: TAUPE }}>
               {isAr ? "إنشاء وتصميم داخلي" : "Construction & Interior Design"}
             </div>
           </div>

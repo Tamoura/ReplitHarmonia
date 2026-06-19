@@ -6,17 +6,22 @@ import { useSite } from "@/context/SiteContext";
 import { services } from "@/data/services";
 import SiteNav from "@/components/SiteNav";
 
-import heroImg from "@assets/IMG_3027_1778871546330.jpeg";
-import portfolio1 from "@assets/IMG_3026_1778871546330.jpeg";
-import portfolio2 from "@assets/IMG_3022_1778871546330.jpeg";
-import portfolio3 from "@assets/IMG_3023_1778871546330.jpeg";
-import portfolio4 from "@assets/IMG_3024_1778871546330.jpeg";
-import portfolio5 from "@assets/IMG_3027_1778871546330.jpeg";
-import portfolio6 from "@assets/IMG_3022_1778871546330.jpeg";
-import materialsImg from "@assets/IMG_3024_1778871546330.jpeg";
-import brandStationery from "@assets/IMG_2942_1778265714255.jpeg";
-import brandEnvelope from "@assets/IMG_2945_1778265714255.jpeg";
-import brandBrochure from "@assets/IMG_2946_1778265714255.jpeg";
+import heroImg from "@assets/3070af67-3d6b-4e84-a291-7a9500d04fc6_1781892830957.jpeg";
+import aboutImg1 from "@assets/4c2fca24-90f0-4dd6-98e4-a197451b92cd_1781892830958.jpeg";
+import aboutImg2 from "@assets/d7b0e88c-7ac4-46b2-a9ac-519dff99455b_1781892830958.jpeg";
+import portfolio1 from "@assets/66282aae-7fb2-4cd7-9dc4-fb11e3080867_1781892830957.jpeg";
+import portfolio2 from "@assets/d797dd24-e2cd-48f7-8ce9-9b2ac480ee76_1781892830957.jpeg";
+import portfolio3 from "@assets/62d96262-8500-4379-9171-c2f0f8e037d2_1781892830957.jpeg";
+import portfolio4 from "@assets/f43dac62-3925-4974-b1ea-d5f8fd2a8b99_1781892830958.jpeg";
+import portfolio5 from "@assets/6b8e1801-6fe4-42c3-b0c6-f8d8c4161f64_1781892830958.jpeg";
+import portfolio6 from "@assets/02f83e45-d48a-4b89-9be6-7899e720c2c0_1781892830958.jpeg";
+import gallery1 from "@assets/95fb1d5d-1177-4df5-8d02-68ae8e7e2b54_1781892830958.jpeg";
+import gallery2 from "@assets/f8f690cf-5cf6-45ba-b724-9557c6462fe8_1781892830957.jpeg";
+import gallery3 from "@assets/01aa74f4-48cf-4be0-9b2c-ad6ccb708b2b_1781892830958.jpeg";
+import gallery4 from "@assets/f0ae6f6d-c412-4795-8062-13b40429632b_1781892830958.jpeg";
+import gallery5 from "@assets/9b7ce79a-5097-412d-96a5-276837e3ebab_1781892830957.jpeg";
+import materialsImg from "@assets/f639aecd-c448-4f53-bf9e-5943fff9e98b_1781892830957.jpeg";
+import materialsImg2 from "@assets/412d26d6-8700-4999-85a2-03dd10b644b9_1781892830957.jpeg";
 
 const CRIMSON = "#660C0D";
 const ALABASTER = "#EFEBE1";
@@ -63,6 +68,7 @@ const t = {
       { tag: "Commercial", title: "Msheireb Boutique Office", desc: "" },
       { tag: "Residential", title: "The Pearl Penthouse", desc: "" },
     ],
+    galleryLabel: "More From Our Portfolio",
     materialsLabel: "Design & Build",
     materialsTitle: "Bespoke furniture and materials of uncompromising quality.",
     materialsP1:
@@ -115,6 +121,7 @@ const t = {
       { tag: "تجاري", title: "مكتب مشيرب", desc: "" },
       { tag: "سكني", title: "بنتهاوس اللؤلؤة", desc: "" },
     ],
+    galleryLabel: "المزيد من أعمالنا",
     materialsLabel: "تصميم وبناء",
     materialsTitle: "أثاث مصمم خصيصاً ومواد ذات جودة لا تُضاهى.",
     materialsP1:
@@ -257,10 +264,10 @@ export default function Home() {
             <FadeIn delay={0.2}>
               <div className="grid grid-cols-2 gap-4">
                 <div className="aspect-[3/4] overflow-hidden">
-                  <img src={brandStationery} alt="Harmonia brand identity" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" style={{ filter: dark ? "brightness(0.85)" : "none" }} />
+                  <img src={aboutImg1} alt="Harmonia exterior architecture" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" style={{ filter: dark ? "brightness(0.85)" : "none" }} />
                 </div>
                 <div className="aspect-[3/4] overflow-hidden mt-10">
-                  <img src={brandBrochure} alt="Harmonia collateral" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" style={{ filter: dark ? "brightness(0.85)" : "none" }} />
+                  <img src={aboutImg2} alt="Harmonia interior" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" style={{ filter: dark ? "brightness(0.85)" : "none" }} />
                 </div>
               </div>
             </FadeIn>
@@ -367,6 +374,21 @@ export default function Home() {
               </FadeIn>
             ))}
           </div>
+
+          <div>
+            <FadeIn>
+              <p className="text-sm md:text-base uppercase tracking-[0.25em] mb-10" style={{ color: TAUPE }}>{c.galleryLabel}</p>
+            </FadeIn>
+            <div className="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-6">
+              {[gallery1, gallery2, gallery3, gallery4, gallery5].map((img, i) => (
+                <FadeIn key={i} delay={(i % 3) * 0.1}>
+                  <div className={`overflow-hidden ${i === 0 ? "md:col-span-2 aspect-[16/10]" : "aspect-[4/5]"}`}>
+                    <motion.img whileHover={{ scale: 1.05 }} transition={{ duration: 0.9, ease: "easeOut" }} src={img} alt={`Harmonia interior detail ${i + 1}`} className="w-full h-full object-cover" style={{ filter: dark ? "brightness(0.9) saturate(0.9)" : "none" }} />
+                  </div>
+                </FadeIn>
+              ))}
+            </div>
+          </div>
         </div>
       </section>
 
@@ -384,10 +406,10 @@ export default function Home() {
             <FadeIn delay={0.2}>
               <div className="grid grid-cols-2 gap-4">
                 <div className="aspect-[3/4] overflow-hidden">
-                  <img src={brandEnvelope} alt="Harmonia brand material" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
+                  <img src={materialsImg2} alt="Ceiling craftsmanship detail" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
                 </div>
                 <div className="aspect-[3/4] overflow-hidden mt-8">
-                  <img src={materialsImg} alt="Interior materials" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
+                  <img src={materialsImg} alt="Bespoke materials detail" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
                 </div>
               </div>
             </FadeIn>

@@ -5,15 +5,15 @@ import { useSite } from "@/context/SiteContext";
 import { serviceBySlug, services } from "@/data/services";
 import SiteNav from "@/components/SiteNav";
 
-import room1 from "@assets/IMG_3027_1778871546330.jpeg";
-import room2 from "@assets/IMG_3026_1778871546330.jpeg";
-import bar from "@assets/IMG_3024_1778871546330.jpeg";
-import dining1 from "@assets/IMG_3022_1778871546330.jpeg";
-import dining2 from "@assets/IMG_3023_1778871546330.jpeg";
-import brandBrochure from "@assets/IMG_2946_1778265714255.jpeg";
-import brochureWhite from "@assets/IMG_2953_1778267466229.jpeg";
-import brochureDark from "@assets/IMG_2948_1778267466229.jpeg";
-import brochureFold from "@assets/IMG_2951_1778267466229.jpeg";
+import room1 from "@assets/f43dac62-3925-4974-b1ea-d5f8fd2a8b99_1781892830958.jpeg";
+import room2 from "@assets/d797dd24-e2cd-48f7-8ce9-9b2ac480ee76_1781892830957.jpeg";
+import bar from "@assets/3070af67-3d6b-4e84-a291-7a9500d04fc6_1781892830957.jpeg";
+import dining1 from "@assets/62d96262-8500-4379-9171-c2f0f8e037d2_1781892830957.jpeg";
+import dining2 from "@assets/6b8e1801-6fe4-42c3-b0c6-f8d8c4161f64_1781892830958.jpeg";
+import brandBrochure from "@assets/66282aae-7fb2-4cd7-9dc4-fb11e3080867_1781892830957.jpeg";
+import brochureWhite from "@assets/f8f690cf-5cf6-45ba-b724-9557c6462fe8_1781892830957.jpeg";
+import brochureDark from "@assets/01aa74f4-48cf-4be0-9b2c-ad6ccb708b2b_1781892830958.jpeg";
+import brochureFold from "@assets/02f83e45-d48a-4b89-9be6-7899e720c2c0_1781892830958.jpeg";
 
 const CRIMSON = "#660C0D";
 const ALABASTER = "#EFEBE1";

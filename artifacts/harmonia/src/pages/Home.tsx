@@ -20,8 +20,17 @@ import gallery2 from "@assets/f8f690cf-5cf6-45ba-b724-9557c6462fe8_1781892830957
 import gallery3 from "@assets/01aa74f4-48cf-4be0-9b2c-ad6ccb708b2b_1781892830958.jpeg";
 import gallery4 from "@assets/f0ae6f6d-c412-4795-8062-13b40429632b_1781892830958.jpeg";
 import gallery5 from "@assets/9b7ce79a-5097-412d-96a5-276837e3ebab_1781892830957.jpeg";
-import materialsImg from "@assets/f639aecd-c448-4f53-bf9e-5943fff9e98b_1781892830957.jpeg";
-import materialsImg2 from "@assets/412d26d6-8700-4999-85a2-03dd10b644b9_1781892830957.jpeg";
+import nightMansion from "@assets/9cc97408-d970-4cea-b890-f5a4e19cfa18_1781893075519.jpeg";
+import bedroomGrand from "@assets/5af65ca9-39a0-49cb-af39-6aa92460fd0f_1781893075519.jpeg";
+import fountainCourt from "@assets/5106f694-f0f7-4698-a633-30a9696254bc_1781893075519.jpeg";
+import majlisSofa from "@assets/b90ac909-83c2-4a3b-939e-4892a527b047_1781893075519.jpeg";
+import villaWhite from "@assets/15ef47d6-2d08-49f5-9390-c371bc962afb_1781893075519.jpeg";
+import villaGrey from "@assets/4a715dd6-3923-4e69-836d-93d9bb71ad16_1781893075519.jpeg";
+import villaCourt from "@assets/58141373-630d-42d1-b067-70a1c82113bf_1781893075519.jpeg";
+import mat1 from "@assets/bdfd608f-76e9-4169-9782-66377bf872d4_1781893075519.jpeg";
+import mat2 from "@assets/2b477e8c-8900-49c2-9fd5-17bae4beb573_1781893075519.jpeg";
+import mat3 from "@assets/a50e1569-3f18-44a3-8142-aa262918a578_1781893075519.jpeg";
+import mat4 from "@assets/fb4ee861-09e4-46bb-b892-1d19bd6b2646_1781893075519.jpeg";
 
 const CRIMSON = "#660C0D";
 const ALABASTER = "#EFEBE1";
@@ -380,10 +389,10 @@ export default function Home() {
               <p className="text-sm md:text-base uppercase tracking-[0.25em] mb-10" style={{ color: TAUPE }}>{c.galleryLabel}</p>
             </FadeIn>
             <div className="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-6">
-              {[gallery1, gallery2, gallery3, gallery4, gallery5].map((img, i) => (
+              {[nightMansion, bedroomGrand, fountainCourt, majlisSofa, gallery1, gallery2, villaWhite, gallery3, villaGrey, gallery4, villaCourt, gallery5].map((img, i) => (
                 <FadeIn key={i} delay={(i % 3) * 0.1}>
                   <div className={`overflow-hidden ${i === 0 ? "md:col-span-2 aspect-[16/10]" : "aspect-[4/5]"}`}>
-                    <motion.img whileHover={{ scale: 1.05 }} transition={{ duration: 0.9, ease: "easeOut" }} src={img} alt={`Harmonia interior detail ${i + 1}`} className="w-full h-full object-cover" style={{ filter: dark ? "brightness(0.9) saturate(0.9)" : "none" }} />
+                    <motion.img whileHover={{ scale: 1.05 }} transition={{ duration: 0.9, ease: "easeOut" }} src={img} alt={`Harmonia project ${i + 1}`} className="w-full h-full object-cover" style={{ filter: dark ? "brightness(0.9) saturate(0.9)" : "none" }} />
                   </div>
                 </FadeIn>
               ))}
@@ -405,11 +414,17 @@ export default function Home() {
             </FadeIn>
             <FadeIn delay={0.2}>
               <div className="grid grid-cols-2 gap-4">
-                <div className="aspect-[3/4] overflow-hidden">
-                  <img src={materialsImg2} alt="Ceiling craftsmanship detail" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
+                <div className="aspect-[4/5] overflow-hidden">
+                  <img src={mat1} alt="Stone, wood and brass material palette" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
                 </div>
-                <div className="aspect-[3/4] overflow-hidden mt-8">
-                  <img src={materialsImg} alt="Bespoke materials detail" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
+                <div className="aspect-[4/5] overflow-hidden mt-8">
+                  <img src={mat2} alt="Marble, leather and travertine samples" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
+                </div>
+                <div className="aspect-[4/5] overflow-hidden -mt-8">
+                  <img src={mat3} alt="Curated finishes and textiles" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
+                </div>
+                <div className="aspect-[4/5] overflow-hidden">
+                  <img src={mat4} alt="Neutral stone and timber composition" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
                 </div>
               </div>
             </FadeIn>

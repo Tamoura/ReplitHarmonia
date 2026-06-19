@@ -73,7 +73,7 @@ export default function ServiceDetail() {
   }
 
   const c = service[lang];
-  const heroImg = heroImages[service.heroImage] ?? portfolio1;
+  const heroImg = heroImages[service.heroImage] ?? room1;
   const currentIndex = services.findIndex(s => s.slug === slug);
   const prevService = currentIndex > 0 ? services[currentIndex - 1] : null;
   const nextService = currentIndex < services.length - 1 ? services[currentIndex + 1] : null;
